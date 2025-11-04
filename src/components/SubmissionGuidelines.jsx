@@ -18,7 +18,7 @@ const SubmissionGuidelines = () => {
         </svg>
       ),
       title: "Plagiarism Policy",
-      description: "The organizers of CHAiCET 2026 regard plagiarism as serious professional misconduct. All submissions will be screened for plagiarism and when identified, the submissions will be rejected."
+      description: "The organizers of ICACS 2026 regard plagiarism as serious professional misconduct. All submissions will be screened for plagiarism and when identified, the submissions will be rejected."
     },
     {
       icon: (
@@ -27,7 +27,7 @@ const SubmissionGuidelines = () => {
         </svg>
       ),
       title: "Withdrawal Policy",
-      description: "The CHAiCET 2026 doesn't encourage withdrawals after the paper is accepted."
+      description: "The ICACS 2026 doesn't encourage withdrawals after the paper is accepted."
     }
   ];
 

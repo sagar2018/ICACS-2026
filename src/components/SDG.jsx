@@ -80,7 +80,7 @@ export default function SDG() {
           <div className="mt-6 text-center">
             <div className="bg-blue-50 border-l-4 border-blue-600 p-4 rounded-lg shadow-md inline-block">
               <p className="text-gray-700 text-sm">
-                <strong className="text-blue-700">CHAiCET 2026</strong> aligns with the United Nations Sustainable Development Goals, 
+                <strong className="text-blue-700">ICACS 2026</strong> aligns with the United Nations Sustainable Development Goals, 
                 focusing on education, innovation, sustainable cities, clean energy, and climate action through cutting-edge research and technology.
               </p>
             </div>

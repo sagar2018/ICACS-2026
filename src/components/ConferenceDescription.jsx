@@ -53,12 +53,12 @@ export default function ConferenceDescription() {
   return (
     <section id="about_conference" className="py-12 bg-white">
       <div className="container mx-auto px-6">
-        <div className="text-center mb-8">
+        <div className="text-center mb-6">
           <h2 className="text-3xl font-bold text-gray-800 border-b-4 border-blue-600 inline-block pb-2">
-            About <span className="text-[#fd7e14]">CHAiCET 2026</span>
+            About <span className="text-[#fd7e14]">ICACS 2026</span>
           </h2>
           <p className="text-gray-600 mt-3 text-lg">
-            CHARUSAT International Conference on Engineering & Technology
+            International Conference on Artificial Intelligence, Communication Technologies & Smart Cities
           </p>
         </div>
 
@@ -67,7 +67,7 @@ export default function ConferenceDescription() {
           <div className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg p-6 mb-6 shadow-md border-l-4 border-blue-600">
             <div className="space-y-3">
               <p className="text-gray-700 leading-relaxed text-justify">
-                The CHARUSAT International Conference on Engineering & Technology (CHAiCET 2026) is a
+                The International Conference on Artificial Intelligence, Communication Technologies & Smart Cities (ICACS 2026) is a
                 multidisciplinary platform which brings together academicians,
                 industry leaders, researchers, technocrats, and experts belonging to
                 various disciplines of Engineering. The conference provides an
@@ -77,7 +77,7 @@ export default function ConferenceDescription() {
                 international peers.
               </p>
               <p className="text-gray-700 leading-relaxed text-justify">
-                The CHAiCET 2026 will help in fostering connections on a global scale
+                The ICACS 2026 will help in fostering connections on a global scale
                 between the participants drawn from various countries leading to
                 networking between them.
               </p>

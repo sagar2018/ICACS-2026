@@ -40,12 +40,12 @@ export default function Hero() {
         >
           <div className="bg-white/80 backdrop-blur-sm py-6 md:py-8 px-4 md:px-6 rounded-lg shadow-2xl border border-white/20 transition-all duration-500 hover:shadow-blue-500/10 animate-fadeIn">
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-[#1869b4] leading-tight transition-all duration-300">
-              <span className="block mb-2 animate-slideUp">CHAiCET 2026</span>
+              <span className="block mb-2 animate-slideUp">ICACS 2026</span>
               <span className="block text-xl md:text-2xl lg:text-3xl text-gray-800 animate-slideUp animation-delay-100">
-                CHARUSAT International Conference on
+                International Conference on 
               </span>
               <span className="block mt-2 text-[#fd7e14] animate-slideUp animation-delay-200">
-                Engineering & Technology (Hybrid)
+                Artificial Intelligence, Communication Technologies & Smart Cities (Hybrid)
               </span>
             </h1>
 

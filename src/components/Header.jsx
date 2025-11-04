@@ -112,8 +112,8 @@ export default function Header() {
       <div className="container mx-auto px-4 flex items-center justify-between">
         <Link href="/" className="flex items-center py-2">
           <Image
-            src="/assets/img/chaicet.png"
-            alt="CHAiCET Logo"
+            src="/assets/img/icacs.png"
+            alt="ICACS 2026 Logo"
             className="h-12 w-100 mr-3"
             width={120}
             height={120}
@@ -126,9 +126,9 @@ export default function Header() {
           {/* About Dropdown */}
           <DesktopDropdown title="About" links={navigationData.aboutLinks} />
 
-          {/* CHAiCET 2026 Dropdown */}
+          {/* ICACS 2026 Dropdown */}
           <DesktopDropdown
-            title="CHAiCET 2026"
+            title="ICACS 2026"
             links={navigationData.icacsLinks}
           />
 
@@ -185,9 +185,9 @@ export default function Header() {
                 links={navigationData.aboutLinks}
               />
 
-              {/* CHAiCET 2026 Section */}
+              {/* ICACS 2026 Section */}
               <MobileMenuSection
-                title="CHAiCET 2026"
+                title="ICACS 2026"
                 links={navigationData.icacsLinks}
               />
 

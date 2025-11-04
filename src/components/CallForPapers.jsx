@@ -93,10 +93,10 @@ export default function CallForPapers() {
       <div className="container mx-auto px-6">
         <div className="text-center mb-6">
           <h2 className="text-3xl font-bold text-gray-800 border-b-4 border-blue-600 inline-block pb-2">
-            Call For <span className="text-[#fd7e14]">Papers</span>
+            Call for <span className="text-[#fd7e14]">Papers</span>
           </h2>
           <p className="text-gray-600 mt-3 text-lg">
-            CHARUSAT International Conference on Engineering & Technology (CHAiCET-2026)
+            International Conference on Artificial Intelligence, Communication Technologies & Smart Cities (ICACS 2026)
           </p>
         </div>
 

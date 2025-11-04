@@ -4,21 +4,21 @@ import React from "react";
 
 export default function Editors() {
   const editors = [
-    {
-      name: "Dr. Mufti Mahmud",
-      affiliation: "Department of Computer Science, Nottingham Trent University, Nottingham NG1 4FQ, United Kingdom",
-      image: "/assets/img/editors/MuftiMahmud.png"
-    },
+    // {
+    //   name: "Dr. Mufti Mahmud",
+    //   affiliation: "Department of Computer Science, Nottingham Trent University, Nottingham NG1 4FQ, United Kingdom",
+    //   image: "/assets/img/editors/MuftiMahmud.png"
+    // },
     {
       name: "Dr. Trushit Upadhyaya",
       affiliation: "Charotar University of Science and Technology (CHARUSAT), Changa, Gujarat, India",
       image: "/assets/img/orgcmt/TrushitUpadhyaya.png"
     },
-    {
-      name: "Dr. Merih Palandoken",
-      affiliation: "Izmir Katip Celebi University, Izmir, Turkey",
-      image: "/assets/img/editors/MerihPalandoken.png"
-    }
+    // {
+    //   name: "Dr. Merih Palandoken",
+    //   affiliation: "Izmir Katip Celebi University, Izmir, Turkey",
+    //   image: "/assets/img/editors/MerihPalandoken.png"
+    // }
   ];
 
   return (
@@ -31,7 +31,7 @@ export default function Editors() {
         </div>
 
         <div className="max-w-7xl mx-auto">
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-1 gap-6">
             {editors.map((editor, index) => (
               <div
                 key={index}

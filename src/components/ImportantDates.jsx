@@ -52,7 +52,7 @@ export default function ImportantDates() {
             Important <span className="text-[#fd7e14]">Dates</span>
           </h2>
           <p className="text-gray-600 mt-3 text-lg">
-            CHARUSAT International Conference on Engineering & Technology (CHAiCET)
+            International Conference on Artificial Intelligence, Communication Technologies & Smart Cities (ICACS 2026)
           </p>
         </div>
 

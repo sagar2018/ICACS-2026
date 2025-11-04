@@ -4,21 +4,21 @@ export default function ContactUs() {
   const contactPersons = [
     {
       name: "Dr. V. R. Panchal",
-      title: "Co-Convener, CHAiCET 2026",
+      title: "Co-Convener, ICACS 2026",
       designation: "Head, Department of Civil Engineering",
       department: "CSPIT, CHARUSAT, Gujarat, India",
       phone: "02692-265081"
     },
     {
       name: "Dr. Amit Thakkar",
-      title: "Co-Convener, CHAiCET 2026",
+      title: "Co-Convener, ICACS 2026",
       designation: "Head, Department of Computer Science & Engineering",
       department: "CSPIT, CHARUSAT, Gujarat, India",
       phone: "02692-265360"
     },
     {
       name: "Dr. Dweepna Garg",
-      title: "Co-Convener, CHAiCET 2026",
+      title: "Co-Convener, ICACS 2026",
       designation: "Head, Department of Information Technology",
       department: "DEPSTAR, CHARUSAT, Gujarat, India",
       phone: "02692-265321"
@@ -69,7 +69,7 @@ export default function ContactUs() {
                 <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
                 <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
               </svg>
-              chaicet@charusat.ac.in
+              icacs@charusat.ac.in
             </div>
           </div>
 
