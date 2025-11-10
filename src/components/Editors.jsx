@@ -5,7 +5,7 @@ import React from "react";
 export default function Editors() {
   const editors = [
     {
-      name: "Mr. Haipeng Liu",
+      name: "Dr. Haipeng Liu",
       affiliation: "Coventry University, Coventry, United Kingdom",
       image: "/assets/img/editors/HaipengLiu.png"
     },
