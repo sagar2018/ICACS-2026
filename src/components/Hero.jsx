@@ -42,21 +42,22 @@ export default function Hero() {
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-[#1869b4] leading-tight transition-all duration-300">
               <span className="block mb-2 animate-slideUp">ICACS 2026</span>
               <span className="block text-xl md:text-2xl lg:text-3xl text-gray-800 animate-slideUp animation-delay-100">
-                International Conference on 
+                International Conference on
               </span>
               <span className="block mt-2 text-[#fd7e14] animate-slideUp animation-delay-200">
-                Artificial Intelligence, Communication Technologies & Smart Cities (Hybrid)
+                Artificial Intelligence, Communication Technologies & Smart
+                Cities (Hybrid)
               </span>
             </h1>
 
             <p className="text-lg md:text-xl font-semibold mt-4 text-gray-800 animate-slideUp animation-delay-300">
-              March 3-4, 2026 | CHARUSAT, India
+              19th September 2026 | CHARUSAT, India
             </p>
 
             <p className="mt-4 text-gray-700 text-base animate-fadeIn animation-delay-400">
               Bringing together researchers, practitioners, and industry experts
-              to discuss the latest advancements in engineering and technology domains
-              across multiple disciplines.
+              to discuss the latest advancements in engineering and technology
+              domains across multiple disciplines.
             </p>
 
             {/* <div className="mt-6 flex flex-wrap gap-3 md:gap-4 justify-center animate-fadeIn animation-delay-500">
