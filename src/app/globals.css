@@ -66,3 +66,14 @@ body {
   opacity: 0;
   animation-fill-mode: forwards;
 }
+
+/* Superscript styling for dates */
+sup {
+  font-size: 0.75em;
+  font-weight: 600;
+  color: inherit;
+  vertical-align: super;
+  line-height: 0;
+  position: relative;
+  top: -0.4em;
+}

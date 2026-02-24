@@ -1,26 +1,28 @@
-import Hero from '../components/Hero';
-import About from '../components/About';
-import ImportantDates from '../components/ImportantDates';
-import CallForPapers from '../components/CallForPapers';
-import Tracks from '../components/Tracks';
-import SubmissionGuidelines from '../components/SubmissionGuidelines';
-import KeynoteSpeakers from '../components/KeynoteSpeakers';
-import Editors from '../components/Editors';
-import TechnicalProgramCommittee from '../components/TechnicalProgramCommittee';
-import TechnicalReviewCommittee from '../components/TechnicalReviewCommittee';
-import AdvisoryCommittee from '../components/AdvisoryCommittee';
-import OrganizingCommittee from '../components/OrganizingCommittee';
-import SDG from '../components/SDG';
-import ContactUs from '../components/ContactUs';
-import ConferenceDescription from '../components/ConferenceDescription';
-import ScrollToTop from '../components/ScrollToTop';
-import LeftSideImportantDatesButton from '../components/LeftSideImportantDatesButton';
+import Hero from "../components/Hero";
+import About from "../components/About";
+import ImportantDates from "../components/ImportantDates";
+import CallForPapers from "../components/CallForPapers";
+import Tracks from "../components/Tracks";
+import SubmissionGuidelines from "../components/SubmissionGuidelines";
+import KeynoteSpeakers from "../components/KeynoteSpeakers";
+import Editors from "../components/Editors";
+import TechnicalProgramCommittee from "../components/TechnicalProgramCommittee";
+import TechnicalReviewCommittee from "../components/TechnicalReviewCommittee";
+import AdvisoryCommittee from "../components/AdvisoryCommittee";
+import OrganizingCommittee from "../components/OrganizingCommittee";
+import SDG from "../components/SDG";
+import ContactUs from "../components/ContactUs";
+import ConferenceDescription from "../components/ConferenceDescription";
+// import PreviousEventsGallery from '../components/PreviousEventsGallery';
+import ScrollToTop from "../components/ScrollToTop";
+import LeftSideImportantDatesButton from "../components/LeftSideImportantDatesButton";
 
 export default function Home() {
   return (
     <>
       <Hero />
       <ConferenceDescription />
+      {/* <PreviousEventsGallery /> */}
       <About />
       <ImportantDates />
       <CallForPapers />
@@ -28,7 +30,7 @@ export default function Home() {
       <SubmissionGuidelines />
       <KeynoteSpeakers />
       <Editors />
-      <OrganizingCommittee />      
+      <OrganizingCommittee />
       <TechnicalProgramCommittee />
       <TechnicalReviewCommittee />
       <AdvisoryCommittee />
