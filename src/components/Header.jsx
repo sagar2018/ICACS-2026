@@ -10,22 +10,25 @@ const navigationData = {
     { href: "https://charusat.ac.in/", text: "CHARUSAT", target: "_blank" },
   ],
   icacsLinks: [
-    { href: "#about", text: "About Conference" },
-    { href: "#impdates", text: "Important Dates" },
-    { href: "#cfp", text: "Call For Papers" },
-    { href: "#tracks", text: "Conference Tracks" },
-    { href: "#submission-guidelines", text: "Paper Submission Guidelines" },
-    { href: "#registration", text: "Registration" },
-    // { href: "#schedule", text: "Conference Schedule", target: "_blank" },
+    { href: "/#about", text: "About Conference" },
+    { href: "/#impdates", text: "Important Dates" },
+    { href: "/#cfp", text: "Call For Papers" },
+    { href: "/#tracks", text: "Conference Tracks" },
+    { href: "/#submission-guidelines", text: "Paper Submission Guidelines" },
+    { href: "/#registration", text: "Registration" },
+    // { href: "/#schedule", text: "Conference Schedule", target: "_blank" },
   ],
   committeeLinks: [
-    { href: "#orgcmt", text: "Organizing Committee" },
-    { href: "#advisory-committee", text: "Advisory Committee" },
+    { href: "/#orgcmt", text: "Organizing Committee" },
+    { href: "/#advisory-committee", text: "Advisory Committee" },
     {
-      href: "#technical-program-committee",
+      href: "/#technical-program-committee",
       text: "Technical Program Committee",
     },
-    { href: "#technical-review-committee", text: "Technical Review Committee" },
+    {
+      href: "/#technical-review-committee",
+      text: "Technical Review Committee",
+    },
   ],
 };
 
@@ -150,14 +153,14 @@ export default function Header() {
           </Link>
 
           <Link
-            href="#speakers"
+            href="/#speakers"
             className="text-[#1869b4] hover:text-[#fd7e14] font-medium px-3 py-2 rounded-md hover:bg-gray-50 transition"
           >
             Keynote Speakers
           </Link>
 
           <Link
-            href="#editors"
+            href="/#editors"
             className="text-[#1869b4] hover:text-[#fd7e14] font-medium px-3 py-2 rounded-md hover:bg-gray-50 transition"
           >
             Editors
@@ -170,7 +173,7 @@ export default function Header() {
           />
 
           <Link
-            href="#contact"
+            href="/#contact"
             className="text-[#1869b4] hover:text-[#fd7e14] font-medium px-3 py-2 rounded-md hover:bg-gray-50 transition"
           >
             Contact
@@ -178,7 +181,7 @@ export default function Header() {
 
           {/* Register Button */}
           <Link
-            href="#registration"
+            href="/#registration"
             className="ml-2 px-5 py-2 bg-gradient-to-r from-[#fd7e14] to-orange-600 hover:from-orange-600 hover:to-[#fd7e14] text-white font-bold rounded-lg shadow-md hover:shadow-lg transition-all duration-300 transform hover:scale-105"
           >
             Register
@@ -231,14 +234,14 @@ export default function Header() {
                 Publication
               </Link>
               <Link
-                href="#speakers"
+                href="/#speakers"
                 className="py-2 font-medium text-[#1869b4] hover:text-[#fd7e14] border-b border-gray-100"
                 onClick={() => setMobileOpen(false)}
               >
                 Keynote Speakers
               </Link>
               <Link
-                href="#editors"
+                href="/#editors"
                 className="py-2 font-medium text-[#1869b4] hover:text-[#fd7e14] border-b border-gray-100"
                 onClick={() => setMobileOpen(false)}
               >
@@ -252,7 +255,7 @@ export default function Header() {
               />
 
               <Link
-                href="#contact"
+                href="/#contact"
                 className="py-2 font-medium text-[#1869b4] hover:text-[#fd7e14] border-b border-gray-100"
                 onClick={() => setMobileOpen(false)}
               >
@@ -261,7 +264,7 @@ export default function Header() {
 
               {/* Register Button */}
               <Link
-                href="#registration"
+                href="/#registration"
                 className="mt-3 py-3 px-4 text-center font-bold bg-gradient-to-r from-[#fd7e14] to-orange-600 text-white rounded-lg shadow-md"
                 onClick={() => setMobileOpen(false)}
               >
