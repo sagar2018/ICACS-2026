@@ -4,7 +4,7 @@ export default function ImportantDates() {
   const importantDates = [
     {
       event: "Paper Submission Deadline",
-      date: "December 30, 2025",
+      date: "July 10, 2026",
       icon: (
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -25,7 +25,7 @@ export default function ImportantDates() {
     },
     {
       event: "Acceptance Notification to Authors",
-      date: "January 30, 2026",
+      date: "August 10, 2026",
       icon: (
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -46,7 +46,7 @@ export default function ImportantDates() {
     },
     {
       event: "Submission of Camera Ready Paper",
-      date: "February 10, 2026",
+      date: "August 25, 2026",
       icon: (
         <svg
           xmlns="http://www.w3.org/2000/svg"
