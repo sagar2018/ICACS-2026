@@ -1,5 +1,6 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import "glightbox/dist/css/glightbox.min.css";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 
@@ -14,8 +15,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "ICACS 2026 - International Conference on Artificial Intelligence, Communication Technologies & Smart Cities",
-  description: "International Conference on Artificial Intelligence, Communication Technologies & Smart Cities - 2026",
+  title:
+    "ICACS 2026 - International Conference on Artificial Intelligence, Communication Technologies & Smart Cities",
+  description:
+    "International Conference on Artificial Intelligence, Communication Technologies & Smart Cities - 2026",
 };
 
 export default function RootLayout({ children }) {

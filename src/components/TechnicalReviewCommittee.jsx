@@ -4,21 +4,21 @@ export default function TechnicalReviewCommittee() {
   const committeeMembers = [
     {
       srNo: 1,
-      name: "Ajay Sidpara",
-      affiliation: "Indian Institute of Technology, Kharagpur",
+      name: "Pinalkumar Engineer",
+      affiliation: "Sardar Vallabhbhai National Institute of Technology, Surat",
       country: "India"
     },
     {
       srNo: 2,
-      name: "Ashok Kherodia",
-      affiliation: "Indian Institute of Information Technology, Kota",
+      name: "Surajit Das",
+      affiliation: "National Institute of Technology, Agartala",
       country: "India"
     },
     {
       srNo: 3,
-      name: "Barnali Chetia",
-      affiliation: "Indian Institute of Information Technology, Vadodara",
-      country: "India"
+      name: "Tzung-Pei Hong",
+      affiliation: "National University of Kaohsiung",
+      country: "Taiwan"
     },
     {
       srNo: 4,
@@ -28,159 +28,99 @@ export default function TechnicalReviewCommittee() {
     },
     {
       srNo: 5,
-      name: "Manoj Kumar Majumder",
-      affiliation: "Indian Institute of Information Technology, Naya Raipur",
-      country: "India"
-    },
-    {
-      srNo: 6,
-      name: "M. K. Shrimali",
-      affiliation: "Malaviya National Institute of Technology, Jaipur",
-      country: "India"
-    },
-    {
-      srNo: 7,
-      name: "Pinalkumar Engineer",
-      affiliation: "Sardar Vallabhbhai National Institute of Technology, Surat",
-      country: "India"
-    },
-    {
-      srNo: 8,
-      name: "R. S. Jangid",
-      affiliation: "Indian Institute of Technology, Bombay",
-      country: "India"
-    },
-    {
-      srNo: 9,
-      name: "Sivavenkateswara Rao",
-      affiliation: "Indian Institute of Information Technology Surat",
-      country: "India"
-    },
-    {
-      srNo: 10,
-      name: "Uday Pratap",
-      affiliation: "Sardar Vallabhbhai National Institute of Technology, Surat",
-      country: "India"
-    },
-    {
-      srNo: 11,
       name: "Vandana Sharma",
       affiliation: "Christ University, Delhi-NCR",
       country: "India"
     },
     {
-      srNo: 12,
+      srNo: 6,
       name: "Ankit Chouhan",
       affiliation: "University of Regina, Canada",
       country: "Canada"
     },
     {
-      srNo: 13,
+      srNo: 7,
       name: "Madonna Lamin",
       affiliation: "ITM (SLS) Baroda University",
       country: "India"
     },
     {
-      srNo: 14,
+      srNo: 8,
       name: "Jaishree Tailor",
       affiliation: "L&T Technology Services, Vadodara",
       country: "India"
     },
     {
-      srNo: 15,
-      name: "Jaideepsinh Raulji",
-      affiliation: "Navrachana University, Vadodara",
-      country: "India"
+      srNo: 9,
+      name: "Purvin Talati",
+      affiliation: "Qualcomm",
+      country: "USA"
     },
     {
-      srNo: 16,
+      srNo: 10,
       name: "Hemant Ghayvat",
       affiliation: "Linnaeus University",
       country: "Sweden"
     },
     {
-      srNo: 17,
-      name: "Ganesh Kale",
-      affiliation: "Sardar Vallabhbhai National Institute of Technology, Surat",
-      country: "India"
-    },
-    {
-      srNo: 18,
-      name: "Dilip Sharma",
-      affiliation: "Malaviya National Institute of Technology, Jaipur",
-      country: "India"
-    },
-    {
-      srNo: 19,
-      name: "Tzung-Pei Hong",
-      affiliation: "National University of Kaohsiung",
-      country: "Taiwan"
-    },
-    {
-      srNo: 20,
+      srNo: 11,
       name: "Narinder Sharma",
       affiliation: "Amritsar Group of Colleges, Punjab",
       country: "India"
     },
     {
-      srNo: 21,
+      srNo: 12,
       name: "Shilpa Githe",
-      affiliation: "Symbiosis Institute of Technology, Pune.",
+      affiliation: "Symbiosis Institute of Technology, Pune",
       country: "India"
     },
     {
-      srNo: 22,
-      name: "Surajit Das",
-      affiliation: "National Institute of Technology, Agartala",
-      country: "India"
-    },
-    {
-      srNo: 23,
+      srNo: 13,
       name: "Dharmen Punjani",
-      affiliation: "Manager Consultant, Semantics Expert, Cencora PharmaLex GmbH, Germany",
+      affiliation: "Cencora PharmaLex GmbH",
       country: "Germany"
     },
     {
-      srNo: 24,
+      srNo: 14,
       name: "Peeyush Chowdhary",
       affiliation: "MBM University, Jodhpur",
       country: "India"
     },
     {
-      srNo: 25,
+      srNo: 15,
       name: "Jagadish.G.Kori",
-      affiliation: "Government Sri Krishnarajendra Silver Jubilee Technological Institute, Bengaluru",
+      affiliation: "Government Sri Krishnarajendra Silver Jubilee Technological Institute",
       country: "India"
     },
     {
-      srNo: 26,
+      srNo: 16,
       name: "Sachin Bakre",
       affiliation: "Visvesvaraya National Institute of Technology Nagpur",
       country: "India"
     },
     {
-      srNo: 27,
-      name: "Purna Saha",
-      affiliation: "Kalinga Institute of Industrial Technology, Bhubaneswar",
-      country: "India"
+      srNo: 17,
+      name: "Ashish Talati",
+      affiliation: "Qualcomm",
+      country: "USA"
     },
     {
-      srNo: 28,
+      srNo: 18,
       name: "Purnanand P.Savoikar",
       affiliation: "Goa College of Engineering, Goa",
       country: "India"
     },
     {
-      srNo: 29,
+      srNo: 19,
       name: "Ajay Sharma",
       affiliation: "MBM University, Jodhpur",
       country: "India"
     },
     {
-      srNo: 30,
-      name: "Rupesh Kumar Tipu",
-      affiliation: "K. R. Mangalam University, Haryana",
-      country: "India"
+      srNo: 20,
+      name: "Bhargav Shukla",
+      affiliation: "Microsoft",
+      country: "USA"
     }
   ];
 
